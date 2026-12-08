@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "folders": [
+    {
+      "id": "folder-mx70nfem-zfuq8wp",
+      "name": "Portraits",
+      "prompts": [
+        {
+          "id": "prompt-mx7285uk-z5e022t",
+          "created_at": "2026-12-03T04:33:50.492Z",
+          "title": "Selfie With a Whale",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"A 20 year old blonde woman with her hair in a ponytail taking a selfie photo with a \\\"duck lips\\\" expression at an aquarium in front of a large whale swimming toward the glass wall behind the woman.\",\"style_description\":{\"aesthetics\":\"amateur quality cellphone photo\",\"lighting\":\"ambient, low light, noisy\",\"photo\":\"35mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"dark, ambient lit indoor modern aquarium, floor to ceiling glass wall enclosing a tank containing a whale\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"A 20 year old blonde woman with her hair in a ponytail taking a selfie photo with a \\\"duck lips\\\" expression\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"dark, ambient lit indoor modern aquarium, floor to ceiling glass wall enclosing a tank containing a whale\"},{\"type\":\"obj\",\"bbox\":[25,388,870,1000],\"desc\":\"whale swimming toward the glass behind the woman\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:33:50.492Z"
+        },
+        {
+          "id": "prompt-mx71ghk6-l7bgqvd",
+          "created_at": "2026-12-03T04:12:19.302Z",
+          "title": "Age Range Test - Male",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"photographic portrait series of a man at 20 years old, 40 years old, 60 years old, and 80 years old\",\"style_description\":{\"aesthetics\":\"studio quality photo\",\"lighting\":\"studio lighting\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"flat white background\",\"elements\":[{\"type\":\"obj\",\"bbox\":[64,0,1000,238],\"desc\":\"a man at 20 years old\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"flat white background\"},{\"type\":\"obj\",\"bbox\":[63,239,999,478],\"desc\":\"the same man at 40 years old\"},{\"type\":\"obj\",\"bbox\":[64,481,1000,730],\"desc\":\"the same man at 60 years old\"},{\"type\":\"obj\",\"bbox\":[64,732,1000,1000],\"desc\":\"the same man at 80 years old\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:12:19.302Z"
+        },
+        {
+          "id": "prompt-mx71eey4-6qmf59t",
+          "created_at": "2026-12-03T04:10:42.604Z",
+          "title": "Age Range Test - Female",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"photographic portrait series of a woman at 20 years old, 40 years old, 60 years old, and 80 years old\",\"style_description\":{\"aesthetics\":\"studio quality photo\",\"lighting\":\"studio lighting\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"flat white background\",\"elements\":[{\"type\":\"obj\",\"bbox\":[64,0,1000,238],\"desc\":\"a woman at 20 years old\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"flat white background\"},{\"type\":\"obj\",\"bbox\":[63,239,999,478],\"desc\":\"the same woman at 40 years old\"},{\"type\":\"obj\",\"bbox\":[64,481,1000,730],\"desc\":\"the same woman at 60 years old\"},{\"type\":\"obj\",\"bbox\":[64,732,1000,1000],\"desc\":\"the same woman at 80 years old\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:10:42.604Z"
+        },
+        {
+          "id": "prompt-mx718a1k-dhaybz2",
+          "created_at": "2026-12-03T04:05:56.312Z",
+          "title": "Candid Afterparty",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"amateur candid low-light cellphone portrait a woman wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\",\"style_description\":{\"aesthetics\":\"amateur quality photo\",\"lighting\":\"ambient, low light, noisy\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"modern home living room\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"amateur candid low-light cellphone portrait a woman wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"modern home living room\"},{\"type\":\"obj\",\"bbox\":[69,813,668,964],\"desc\":\"lit floor lamp spilling warm light throughout the room\\n\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:05:56.312Z"
+        },
+        {
+          "id": "prompt-mx70np0j-8wmr8h8",
+          "created_at": "2026-12-03T03:49:55.939Z",
+          "title": "Woman at Museum",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"portrait from the chest up of a woman wearing a white t-shirt and jeans smiling softly with a closed mouth\",\"style_description\":{\"aesthetics\":\"high quality professional photo\",\"lighting\":\"soft, even studio lighting\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"modern art museum\",\"elements\":[{\"type\":\"obj\",\"bbox\":[139,157,1000,832],\"desc\":\"studio portrait from the chest up of a woman wearing a white t-shirt and jeans smiling softly with a closed mouth\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"modern art museum\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-05T16:57:54.849Z"
+        }
+      ]
+    },
+    {
+      "id": "folder-mx71vip1-dbxae7k",
+      "name": "Celebs",
+      "prompts": [
+        {
+          "id": "prompt-mx71u0ql-xwwxoy0",
+          "created_at": "2026-12-03T04:22:50.685Z",
+          "title": "Candid Afterparty - Taylor Swift",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"amateur candid low-light cellphone portrait of Taylor Swift wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\",\"style_description\":{\"aesthetics\":\"amateur quality photo\",\"lighting\":\"ambient, low light, noisy\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"modern home living room\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"amateur candid low-light cellphone portrait of Taylor Swift wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"modern home living room\"},{\"type\":\"obj\",\"bbox\":[69,813,668,964],\"desc\":\"lit floor lamp spilling warm light throughout the room\\n\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:24:46.383Z"
+        },
+        {
+          "id": "prompt-mx71vzxa-bh9cqzv",
+          "created_at": "2026-12-03T04:24:22.942Z",
+          "title": "Candid Afterparty - Kristen Stewart",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"amateur candid low-light cellphone portrait of Kristen Stewart wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\",\"style_description\":{\"aesthetics\":\"amateur quality photo\",\"lighting\":\"ambient, low light, noisy\",\"photo\":\"85mm f/1.8\",\"medium\":\"photograph\"},\"compositional_deconstruction\":{\"background\":\"modern home living room\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"amateur candid low-light cellphone portrait of Kristen Stewart wearing a green shimmering dress in bare feet holding her shoes in one hand and laughing at the camera\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"modern home living room\"},{\"type\":\"obj\",\"bbox\":[69,813,668,964],\"desc\":\"lit floor lamp spilling warm light throughout the room\\n\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-03T04:24:22.942Z"
+        }
+      ]
+    },
+    {
+      "id": "folder-mx72iyf9-ckr7zcn",
+      "name": "Styles",
+      "prompts": [
+        {
+          "id": "prompt-mxb3h3ec-w0ed56j",
+          "created_at": "2026-12-06T00:19:51.540Z",
+          "title": "Film Stocks - Faded 35mm",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"Photograph from the side of a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\",\"style_description\":{\"aesthetics\":\"slightly faded 35mm color film photograph, softened contrast, milky shadows, muted warm highlights, subtle organic grain, worn vintage look without heavy artificial filters\",\"lighting\":\"ambient lighting\",\"photo\":\"35mm f/1.8\",\"medium\":\"film photography\"},\"compositional_deconstruction\":{\"background\":\"field of flowers\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"field of flowers\"},{\"type\":\"obj\",\"bbox\":[299,562,388,620],\"desc\":\"a monarch butterfly\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-06T00:20:11.546Z"
+        },
+        {
+          "id": "prompt-mxb3gg0m-q8vddfv",
+          "created_at": "2026-12-06T00:19:21.238Z",
+          "title": "Film Stocks - B/W",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"Photograph from the side of a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\",\"style_description\":{\"aesthetics\":\"high-contrast 35mm black and white film still, deep crushed blacks, crisp silver highlights, pronounced organic film grain, directional side lighting, classic documentary street framing\",\"lighting\":\"ambient lighting\",\"photo\":\"35mm f/1.8\",\"medium\":\"film photography\"},\"compositional_deconstruction\":{\"background\":\"field of flowers\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"field of flowers\"},{\"type\":\"obj\",\"bbox\":[299,562,388,620],\"desc\":\"a monarch butterfly\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-06T00:19:37.278Z"
+        },
+        {
+          "id": "prompt-mxb3fakn-s56slpe",
+          "created_at": "2026-12-06T00:18:27.527Z",
+          "title": "Film Stocks - Cinestill",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"Photograph from the side of a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\",\"style_description\":{\"aesthetics\":\"nighttime 35mm motion picture frame lit by practical neon signs and streetlamps, subtle red halation around bright highlights, deep cool shadows, rich contrast, fine film grain, shallow depth of field, anamorphic lens characteristics\",\"lighting\":\"ambient lighting\",\"photo\":\"35mm f/1.8\",\"medium\":\"film photography\"},\"compositional_deconstruction\":{\"background\":\"field of flowers\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"field of flowers\"},{\"type\":\"obj\",\"bbox\":[299,562,388,620],\"desc\":\"a monarch butterfly\"}]}}",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-06T00:19:05.520Z"
+        },
+        {
+          "id": "prompt-mx72jgjh-vxdns1e",
+          "created_at": "2026-12-03T04:42:37.565Z",
+          "title": "Film Stocks - Portra",
+          "type": "positive",
+          "body": "{\"high_level_description\":\"Photograph from the side of a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\",\"style_description\":{\"aesthetics\":\"35mm film photograph in natural golden hour light, warm natural skin tones, slightly lifted blacks, soft highlight roll-off, fine organic film grain, candid composition, shot on a 35mm prime lens\",\"lighting\":\"ambient lighting\",\"photo\":\"35mm f/1.8\",\"medium\":\"film photography\"},\"compositional_deconstruction\":{\"background\":\"field of flowers\",\"elements\":[{\"type\":\"obj\",\"bbox\":[55,146,991,581],\"desc\":\"a 30 year old woman in a yellow sundress standing in a field of flowers reaching one hand out as a monarch butterfly settles on her fingertips\"},{\"type\":\"obj\",\"bbox\":[1,2,1000,1000],\"desc\":\"field of flowers\"},{\"type\":\"obj\",\"bbox\":[299,562,388,620],\"desc\":\"a monarch butterfly\"}]}}",
+          "tags": [],
+          "notes": "• Warm 35mm Daylight (Kodak Portra / Gold style): 35mm film photograph in natural golden hour light, warm natural skin tones, slightly lifted blacks, soft highlight roll-off, fine organic film grain, candid composition, shot on a 35mm prime lens\n• Moody Night & Neon (CineStill / tungsten style): nighttime 35mm motion picture frame lit by practical neon signs and streetlamps, subtle red halation around bright highlights, deep cool shadows, rich contrast, fine film grain, shallow depth of field, anamorphic lens characteristics\n• 90s Point-and-Shoot / Disposable Flash: 1990s 35mm point-and-shoot snapshot at night with direct on-camera flash, slightly harsh frontal lighting, soft falloff into shadows, natural film grain, candid unposed framing, subtle color shift\n• High-Contrast Black & White: high-contrast 35mm black and white film still, deep crushed blacks, crisp silver highlights, pronounced organic film grain, directional side lighting, classic documentary street framing\n• Faded / Expired Film: slightly faded 35mm color film photograph, softened contrast, milky shadows, muted warm highlights, subtle organic grain, worn vintage look without heavy artificial filters",
+          "updated_at": "2026-12-06T00:18:52.540Z"
+        }
+      ]
+    },
+    {
+      "id": "folder-mx7spr4p-ihhanwy",
+      "name": "Edits",
+      "prompts": [
+        {
+          "id": "prompt-mx7twidx-4owf7ww",
+          "created_at": "2026-12-03T17:28:36.117Z",
+          "title": "Character Swap + Additional Subject Ref",
+          "type": "positive",
+          "body": "Replace the woman in image 1 with the woman in image 2. Preserve the pose from the woman in image 1. The woman in image 2 is now wearing a light blue sundress and flipflops. The man on the right in image3 is standing to the right of the main subject watching with his mouth open in shock. He's wearing the same outfit and sunglasses.",
+          "tags": [],
+          "notes": "",
+          "updated_at": "2026-12-06T00:21:02.556Z"
+        },
+        {
+          "id": "prompt-mx7sv5fl-s7lglo4",
+          "created_at": "2026-12-03T16:59:33.057Z",
+          "title": "Pose Reference - Character Swap",
+          "type": "positive",
+          "body": "Replace the woman in image 1 with the woman in image 2. Preserve the pose from the woman in image 1. The woman in image 2 is now wearing a light blue sundress and flipflops.",
+          "tags": [
+            "qwen2.1"
+          ],
+          "notes": "",
+          "updated_at": "2026-12-06T00:21:37.573Z"
+        },
+        {
+          "id": "prompt-mx7sq865-kv0q5ek",
+          "created_at": "2026-12-03T16:55:43.326Z",
+          "title": "Pose Reference - Pose as Secondary",
+          "type": "positive",
+          "body": "The woman in image 1 is now wearing a light blue sundress and flip flops standing on Main Street USA in the Magic Kingdom at Walt Disney World with Cinderella Castle in the background. She's smiling and posing for the camera in the pose as the woman in image 2 with one leg raised behind and both arms up. The scene is evenly lit from natural sunlight.",
+          "tags": [
+            "qwen2.1"
+          ],
+          "notes": "",
+          "updated_at": "2026-12-06T00:21:54.653Z"
+        },
+        {
+          "id": "prompt-mx800cpr-uas5bon",
+          "created_at": "2026-12-03T20:19:33.087Z",
+          "title": "Basic Ref Edit",
+          "type": "positive",
+          "body": "The woman is now wearing a light blue sundress and flip flops standing on Main Street USA in the Magic Kingdom at Walt Disney World with Cinderella Castle in the background. She's smiling and posing for the camera with one foot raised. Natural sunlight shining from behind and to the right of the camera toward the castle in an amateur shot taken from a cellphone.",
+          "tags": [
+            "qwen2.1"
+          ],
+          "notes": "",
+          "updated_at": "2026-12-03T23:50:01.464Z"
+        }
+      ]
+    }
+  ],
+  "id": "31a6477386884b8cbd69c91d82ba2434",
+  "name": "Ideogram Testing",
+  "revision": 36,
+  "updated_at": "2026-12-06T00:21:54.917053+00:00"
+}
